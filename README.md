@@ -30,6 +30,7 @@ Maintained by [Peace & Humanity Welfare Organization (PHWO)](https://phwo.org/),
 - [Inheritance of property in Pakistan from abroad](https://phwo.org/legal-aid/inheritance-of-property-in-pakistan-from-abroad/)
 - [Power of attorney for Pakistan from abroad](https://phwo.org/legal-aid/power-of-attorney-for-pakistan-from-abroad/)
 - [Property disputes and fraud in Pakistan](https://phwo.org/legal-aid/property-disputes-and-fraud-in-pakistan/)
+- [Online fraud: how to try to get your money back](https://farsec.com.pk/online-fraud-paisa-wapas-pakistan/): free Roman Urdu guide from FarSec Cyber Security to the bank, wallet, Banking Mohtasib and NCCIA complaint steps.
 - [Law and Justice Commission of Pakistan: District Legal Empowerment Committees](https://ljcp.gov.pk/Detail/NDI4NmU0OTItYTMyMC00MWIwLWJhYWEtZjI1ODMzNGNhMjgy): the official government free legal aid route.
 
 ## Health
